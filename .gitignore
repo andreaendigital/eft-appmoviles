@@ -1,0 +1,57 @@
+# ════════════════════════════════════════════════
+# .gitignore para proyecto Android — PizzeriaApp
+# ════════════════════════════════════════════════
+
+# ── Archivos de compilación ──────────────────────
+*.class
+*.dex
+*.ap_
+*.apk
+*.aab
+*.aar
+
+# ── Directorios de build ─────────────────────────
+**/build/
+out/
+
+# ── Android Studio / IntelliJ ────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Gradle ───────────────────────────────────────
+.gradle/
+local.properties
+gradle/wrapper/gradle-wrapper.jar
+
+# ── Keystore y credenciales (NUNCA subir al repo) ─
+*.jks
+*.keystore
+*.p12
+google-services.json
+keystore.properties
+secrets.properties
+
+# ── Archivos del sistema operativo ───────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Spotlight-V100
+.Trashes
+
+# ── Logs ─────────────────────────────────────────
+*.log
+*.temp
+*.tmp
+
+# ── NDK ──────────────────────────────────────────
+obj/
+
+# ── Coverage ─────────────────────────────────────
+jacocoHtml/

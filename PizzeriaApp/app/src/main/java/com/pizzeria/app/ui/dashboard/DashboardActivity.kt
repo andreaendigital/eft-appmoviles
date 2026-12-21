@@ -14,7 +14,9 @@ import com.pizzeria.app.data.model.RolUsuario
 import com.pizzeria.app.ui.auth.AuthViewModel
 import com.pizzeria.app.ui.auth.LoginActivity
 import com.pizzeria.app.ui.clientes.ClientesActivity
+import com.pizzeria.app.ui.entregas.EntregasActivity
 import com.pizzeria.app.ui.notificaciones.NotificacionesActivity
+import com.pizzeria.app.ui.pedidos.MisPedidosActivity
 import com.pizzeria.app.ui.pedidos.PedidosActivity
 
 class DashboardActivity : AppCompatActivity() {
@@ -23,9 +25,11 @@ class DashboardActivity : AppCompatActivity() {
 
     private lateinit var tvBienvenida:       TextView
     private lateinit var tvRol:              TextView
-    private lateinit var btnPedidos:         Button
-    private lateinit var btnClientes:        Button
-    private lateinit var btnNotificaciones:  Button
+    private lateinit var btnPedidos:         Button   // Admin / Repartidor
+    private lateinit var btnClientes:        Button   // Solo Admin
+    private lateinit var btnEntregas:        Button   // Admin / Repartidor
+    private lateinit var btnMisPedidos:      Button   // Solo Cliente
+    private lateinit var btnNotificaciones:  Button   // Todos
     private lateinit var btnCerrarSesion:    Button
     private lateinit var layoutAdmin:        View
 
@@ -46,6 +50,8 @@ class DashboardActivity : AppCompatActivity() {
         tvRol             = findViewById(R.id.tvRolUsuario)
         btnPedidos        = findViewById(R.id.btnIrPedidos)
         btnClientes       = findViewById(R.id.btnIrClientes)
+        btnEntregas       = findViewById(R.id.btnIrEntregas)
+        btnMisPedidos     = findViewById(R.id.btnIrMisPedidos)
         btnNotificaciones = findViewById(R.id.btnIrNotificaciones)
         btnCerrarSesion   = findViewById(R.id.btnCerrarSesion)
         layoutAdmin       = findViewById(R.id.layoutAccionesAdmin)
@@ -53,27 +59,28 @@ class DashboardActivity : AppCompatActivity() {
 
     private fun configurarUI() {
         val usuario = AuthViewModel.usuarioActual
-        if (usuario == null) {
-            irALogin()
-            return
-        }
+        if (usuario == null) { irALogin(); return }
 
         tvBienvenida.text = "¡Hola, ${usuario.nombre}! 🍕"
         tvRol.text        = "Rol: ${usuario.rol.name}"
 
-        // Mostrar secciones según el rol
+        // Visibilidad por rol
         when (usuario.rol) {
             RolUsuario.ADMIN -> {
-                layoutAdmin.visibility = View.VISIBLE
-                btnClientes.visibility = View.VISIBLE
+                layoutAdmin.visibility  = View.VISIBLE
+                btnClientes.visibility  = View.VISIBLE
+                btnEntregas.visibility  = View.VISIBLE
+                btnMisPedidos.visibility = View.GONE
             }
             RolUsuario.REPARTIDOR -> {
-                layoutAdmin.visibility = View.VISIBLE
-                btnClientes.visibility = View.GONE
+                layoutAdmin.visibility  = View.VISIBLE
+                btnClientes.visibility  = View.GONE
+                btnEntregas.visibility  = View.VISIBLE
+                btnMisPedidos.visibility = View.GONE
             }
             RolUsuario.CLIENTE -> {
-                layoutAdmin.visibility = View.GONE
-                btnClientes.visibility = View.GONE
+                layoutAdmin.visibility  = View.GONE    // oculta pedidos/clientes/entregas del admin
+                btnMisPedidos.visibility = View.VISIBLE
             }
         }
     }
@@ -86,6 +93,17 @@ class DashboardActivity : AppCompatActivity() {
 
         btnClientes.setOnClickListener {
             startActivity(Intent(this, ClientesActivity::class.java))
+            overridePendingTransition(R.anim.fade_in, R.anim.fade_out)
+        }
+
+        btnEntregas.setOnClickListener {
+            startActivity(Intent(this, EntregasActivity::class.java))
+            overridePendingTransition(R.anim.fade_in, R.anim.fade_out)
+        }
+
+        // Pantalla exclusiva del cliente: consulta sus pedidos e historial
+        btnMisPedidos.setOnClickListener {
+            startActivity(Intent(this, MisPedidosActivity::class.java))
             overridePendingTransition(R.anim.fade_in, R.anim.fade_out)
         }
 

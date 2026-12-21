@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondoApp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Datos del Pedido"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primaryColor"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Nombre del cliente -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre del cliente *"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <EditText
+            android:id="@+id/etClienteNombrePedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName|textCapWords"
+            android:hint="Ej: Juan Pérez"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Tipo de pizza -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo de pizza *"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <Spinner
+            android:id="@+id/spinnerTipoPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Ingredientes extra -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingredientes (separados por coma)"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <EditText
+            android:id="@+id/etIngredientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Tomate, Mozzarella, Albahaca"
+            android:inputType="text"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Tamaño -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tamaño *"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <Spinner
+            android:id="@+id/spinnerTamanoPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Tipo de entrega -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo de entrega *"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <Spinner
+            android:id="@+id/spinnerTipoEntrega"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Dirección -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dirección de entrega"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <EditText
+            android:id="@+id/etDireccionPedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Requerida si es a domicilio"
+            android:inputType="textPostalAddress"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Notas -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notas adicionales"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+        <EditText
+            android:id="@+id/etNotasPedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Sin cebolla, entregar en portería…"
+            android:inputType="textMultiLine"
+            android:lines="2"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnAgregarPedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar Pedido"
+            android:backgroundTint="@color/primaryColor"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <ProgressBar
+            android:id="@+id/progressBarNuevoPedido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

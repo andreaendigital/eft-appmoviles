@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PizzeriaApp</string>
+    <string name="app_descripcion">Sistema de Gestión de Pedidos</string>
+
+    <!-- Autenticación -->
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="btn_iniciar_sesion">Iniciar Sesión</string>
+    <string name="link_olvide_password">¿Olvidaste tu contraseña?</string>
+    <string name="btn_recuperar">Enviar enlace de recuperación</string>
+    <string name="error_email_vacio">Ingresa tu email</string>
+    <string name="error_password_vacio">Ingresa tu contraseña</string>
+    <string name="error_credenciales">Credenciales incorrectas</string>
+
+    <!-- Dashboard -->
+    <string name="btn_pedidos">📋 Gestión de Pedidos</string>
+    <string name="btn_clientes">👥 Gestión de Clientes</string>
+    <string name="btn_notificaciones">🔔 Notificaciones</string>
+    <string name="btn_cerrar_sesion">Cerrar Sesión</string>
+
+    <!-- Pedidos -->
+    <string name="title_pedidos">Gestión de Pedidos</string>
+    <string name="title_nuevo_pedido">Nuevo Pedido</string>
+    <string name="label_tipo_pizza">Tipo de pizza</string>
+    <string name="label_tamano">Tamaño</string>
+    <string name="label_tipo_entrega">Tipo de entrega</string>
+    <string name="btn_registrar_pedido">Registrar Pedido</string>
+    <string name="confirmar_eliminar_pedido">¿Estás seguro de eliminar este pedido?</string>
+
+    <!-- Clientes -->
+    <string name="title_clientes">Gestión de Clientes</string>
+    <string name="title_nuevo_cliente">Nuevo Cliente</string>
+    <string name="title_editar_cliente">Editar Cliente</string>
+    <string name="btn_guardar_cliente">Guardar Cliente</string>
+    <string name="confirmar_eliminar_cliente">¿Estás seguro de eliminar este cliente?</string>
+
+    <!-- Notificaciones -->
+    <string name="title_notificaciones">Notificaciones</string>
+    <string name="btn_marcar_todas">Marcar todas leídas</string>
+    <string name="sin_notificaciones">No tienes notificaciones</string>
+
+    <!-- Errores generales -->
+    <string name="error_generico">Ha ocurrido un error. Intenta nuevamente.</string>
+    <string name="operacion_exitosa">Operación realizada con éxito</string>
+</resources>

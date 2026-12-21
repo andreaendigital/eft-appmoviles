@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Tipo y fecha en fila -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvTipoNotif"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ℹ️ INFO"
+                android:textSize="11sp"
+                android:textColor="@color/accentColor"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvFechaNotif"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fecha"
+                android:textSize="11sp"
+                android:textColor="@color/textSecundario" />
+        </LinearLayout>
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTituloNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Título"
+            android:textSize="15sp"
+            android:textColor="@android:color/black" />
+
+        <!-- Mensaje -->
+        <TextView
+            android:id="@+id/tvMensajeNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Mensaje"
+            android:textSize="13sp"
+            android:textColor="@color/textSecundario" />
+
+        <!-- Botón marcar leída -->
+        <Button
+            android:id="@+id/btnMarcarLeida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Marcar como leída"
+            android:textSize="12sp"
+            android:backgroundTint="@color/secondaryColor"
+            android:textColor="#FFFFFF"
+            android:paddingHorizontal="12dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

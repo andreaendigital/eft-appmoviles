@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondoApp">
+
+    <!-- Barra de búsqueda y orden -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="@color/primaryColor">
+
+        <EditText
+            android:id="@+id/etBuscarCliente"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Buscar cliente…"
+            android:background="@android:drawable/editbox_background"
+            android:padding="8dp"
+            android:inputType="text"
+            android:imeOptions="actionSearch"
+            android:textColor="@android:color/black"
+            android:textColorHint="#888888" />
+
+        <Button
+            android:id="@+id/btnBuscarCliente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="🔍"
+            android:backgroundTint="@color/accentColor"
+            android:textColor="#FFFFFF"
+            android:minWidth="0dp"
+            android:paddingHorizontal="12dp" />
+
+        <Button
+            android:id="@+id/btnOrdenarClientes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="A → Z"
+            android:backgroundTint="@color/secondaryColor"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="10dp" />
+    </LinearLayout>
+
+    <!-- Botón nuevo cliente -->
+    <Button
+        android:id="@+id/btnNuevoCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ Agregar Cliente"
+        android:backgroundTint="@color/primaryColor"
+        android:textColor="#FFFFFF"
+        android:layout_margin="10dp" />
+
+    <ProgressBar
+        android:id="@+id/progressBarClientes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvSinClientes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="No hay clientes registrados"
+        android:textColor="@color/textSecundario"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerClientes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

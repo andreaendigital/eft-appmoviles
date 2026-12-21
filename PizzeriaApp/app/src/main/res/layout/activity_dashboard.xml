@@ -67,7 +67,27 @@
                 android:textSize="16sp"
                 android:backgroundTint="@color/secondaryColor" />
 
+            <Button
+                android:id="@+id/btnIrEntregas"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginBottom="12dp"
+                android:text="🏍  Coordinación de Entregas"
+                android:textSize="16sp"
+                android:backgroundTint="@color/primaryDark" />
+
         </LinearLayout>
+
+        <!-- Botón exclusivo del cliente: ver sus propios pedidos -->
+        <Button
+            android:id="@+id/btnIrMisPedidos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="12dp"
+            android:text="📦  Mis Pedidos e Historial"
+            android:textSize="16sp"
+            android:backgroundTint="@color/secondaryColor"
+            android:visibility="gone" />
 
         <!-- Notificaciones (todos los roles) -->
         <Button
