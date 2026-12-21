@@ -10,6 +10,12 @@
 *.aab
 *.aar
 
+# ── Archivos binarios grandes (no subir a GitHub) ─
+*.zip
+*.mp4
+*.mov
+*.avi
+
 # ── Directorios de build ─────────────────────────
 **/build/
 out/
