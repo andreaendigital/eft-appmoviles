@@ -89,6 +89,13 @@
             android:parentActivityName=".ui.dashboard.DashboardActivity" />
 
         <!-- ══════════════════════════════════════════════
+             SERVICE y RECEIVER
+             ══════════════════════════════════════════════ -->
+        <service
+            android:name=".service.PedidoService"
+            android:exported="false" />
+
+        <!-- ══════════════════════════════════════════════
              MÓDULO: NOTIFICACIONES
              ══════════════════════════════════════════════ -->
         <activity
