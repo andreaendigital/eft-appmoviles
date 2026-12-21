@@ -3,6 +3,7 @@
 > **Examen Final — Desarrollo Móvil**  
 > DUOC UC · Analista Programador · Semestre 2024  
 > Lenguaje: **Kotlin** · Entorno: **Android Studio** · Arquitectura: **MVVM**
+> Link Video: 
 
 ---
 
